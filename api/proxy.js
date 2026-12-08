@@ -5,7 +5,7 @@ const app = express();
 app.use(express.json());
 const PORT = 3002;
 
-app.post("/proxy", async (req, res) => {
+app.post("/api/proxy", async (req, res) => {
     try {
         const url = req.query.url;
         if (!url) {
