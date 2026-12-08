@@ -11,7 +11,7 @@ app.post("/proxy", async (req, res) => {
         if (!url) {
             return res.status(400).json({ error: "URL faltando" });
         }   
-        console.log(url)
+        console.log(url)    
         console.log("Requisição proxy para");
 
         if (url === "https://www.txunabet.co.mz/api/v1/public/platform/security/auth/sessions/refresh") {
