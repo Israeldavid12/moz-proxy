@@ -81,16 +81,17 @@ app.post("/proxy", async (req, res) => {
     }
 });
 
+module.exports = app;
 
 
 
-app.get("/", (req, res) => {
-    console.log("Verificação de saúde recebida");
-    res.send("OK");
-});
+// app.get("/", (req, res) => {
+//     console.log("Verificação de saúde recebida");
+//     res.send("OK");
+// });
 
-app.listen(PORT, "0.0.0.0", () => {
-    console.log("Proxy Moçambique rodando na porta ", PORT);
-});
+// app.listen(PORT, "0.0.0.0", () => {
+//     console.log("Proxy Moçambique rodando na porta ", PORT);
+// });
 
 
